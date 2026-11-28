@@ -1,0 +1,18 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mlappinstall
+*.mltbx
+slprj/
+codegen/
+
+# Python version: installed packages and caches
+python/.venv/
+__pycache__/
+*.pyc
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "FROGAnalyzer: ultrashort-pulse characterization by frequency-resolved optical gating (MATLAB and Python versions)"
+abstract: "An app for the characterization of ultrashort laser pulses by frequency-resolved optical gating (FROG). It retrieves the intensity and phase of a pulse from a measured trace with the COPRA and PCGPA algorithms, for SHG, PG, TG, SD, THG and XFROG geometries, and simulates FROG traces of test pulses. Raw spectrometer data can be loaded as they are; background subtraction, an automatic choice of the grid, noise filters and the frequency-marginal correction of SHG traces with the measured spectrum prepare the trace. The MATLAB version is a single file; it requires MATLAB R2020b or later and no additional toolboxes. A Python version with the same functions is included; it runs without MATLAB."
+authors:
+  - given-names: Woojae
+    family-names: Kim
+    affiliation: "Department of Chemistry, Yonsei University"
+    orcid: "https://orcid.org/0000-0001-8638-8744"
+version: 1.0.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/woojae-collab/FROGAnalyzer"
+keywords:
+  - MATLAB
+  - Python
+  - FROG
+  - frequency-resolved optical gating
+  - ultrashort pulses
+  - pulse characterization
+  - ultrafast spectroscopy
